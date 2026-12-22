@@ -1,11 +1,11 @@
 static void imprimeInfo(Object obj) {
 
-	if (obj instanceof Empleado) {
-		Empleado emp = (Empleado) obj;
+	if (obj instanceof Empleado emp && emp.apellido1().startsWith("A")) {
+		// Empleado emp = (Empleado) obj;
 		IO.println(emp);
-	} else if (obj instanceof Estudiante) {
-		Estudiante est = (Estudiante) obj;
-		IO.println(est);
+	} else if (obj instanceof Estudiante estudiante) {
+		// Estudiante est = (Estudiante) obj;
+		IO.println(estudiante);
 	} else 
 		IO.println("El objeto recibido es invalido");
 		
